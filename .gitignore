@@ -43,3 +43,6 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# 도구 상태 (코드랩 내용 아님)
+.omc/
